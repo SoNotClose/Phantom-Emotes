@@ -1,6 +1,20 @@
 {
     "entries": [
         {
+            "version": "1.6.5",
+            "date": "2026-12-1",
+            "title": "Update",
+            "changes": [
+                "Updated to the latest fortnite version",
+                "Updated to the latest gorilla tag version",
+                "Fixed all emotes that snapped around",
+                "Fixed UI Dropdown fucking up",
+                "Fixed new wheel not showing on VR",
+                "Fixed loader not updating automaticlly",
+                "best dma fortnite cheater :3"
+            ]
+        },
+        {
             "version": "1.6.4",
             "date": "2026-11-21",
             "title": "Update",
